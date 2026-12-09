@@ -5,7 +5,7 @@ Research software in cryptography and policy analysis.
 ## Web apps
 
 - [svp](https://svp.walterslabs.dev): Policy analysis tool comparing SCOTUS opinions with open public opinion data.
-- [sketchgrove](https://projects.walterslabs.dev): A lightweight, collaborative project management tool for artists and creatives.
+- [sketchgrove](https://sketchgrove.walterslabs.dev): A lightweight, collaborative project management tool for artists and creatives.
 
 ## Educational cryptography software
 
