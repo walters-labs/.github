@@ -1,4 +1,4 @@
-t# Walters Labs
+# Walters Labs
 
 Research software in cryptography and policy analysis.
 
