@@ -1,4 +1,4 @@
-# Walters Labs
+t# Walters Labs
 
 Research software in cryptography and policy analysis.
 
@@ -6,6 +6,7 @@ Research software in cryptography and policy analysis.
 
 - [svp](https://svp.walterslabs.dev): Policy analysis tool comparing SCOTUS opinions with open public opinion data.
 - [sketchgrove](https://sketchgrove.walterslabs.dev): A lightweight, collaborative project management tool for artists and creatives.
+- [event-map](https://eventmap.walterslabs.dev): An interactive map of events in the Washington, DC area.
 
 ## Educational cryptography software
 
