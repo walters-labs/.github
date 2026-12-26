@@ -5,7 +5,7 @@ Practical and research applications, and educational implementations of cryptogr
 ## Web apps
 
 - [svp](https://svp.walterslabs.dev): Policy analysis tool comparing SCOTUS opinions with open public opinion data.
-- [sketchgrove](https://sketchgrove.walterslabs.dev): A lightweight, collaborative project management tool for artists and creatives.
+- [sketchgrove](https://sketchgrove.walterslabs.dev): A lightweight project management tool for artists and creatives.
 - [dc-event-map](https://dceventmap.com): An interactive map of events in the Washington, DC area.
 
 ## Educational cryptography software
