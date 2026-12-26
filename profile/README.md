@@ -1,6 +1,6 @@
 # Walters Labs
 
-Practical apps and educational implementations of cryptography standards.
+Practical and research applications, and educational implementations of cryptography standards.
 
 ## Web apps
 
