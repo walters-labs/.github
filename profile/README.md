@@ -1,6 +1,6 @@
 # Walters Labs
 
-Research software in cryptography and policy analysis.
+An independent software lab building research tools and practical applications.
 
 ## Web apps
 
