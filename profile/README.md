@@ -1,6 +1,6 @@
 # Walters Labs
 
-An independent software lab building research tools and practical applications.
+Practical apps and educational implementations of cryptography standards.
 
 ## Web apps
 
